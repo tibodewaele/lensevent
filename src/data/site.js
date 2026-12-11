@@ -69,7 +69,7 @@ export const pakketten = [
 // --- Backdrop -----------------------------------------------------
 export const backdrop = {
   // Optie 1: backdrop bijhuren bij een photobooth-boeking
-  huurPrijs: "50",
+  huurPrijs: "70",
   // Optie 2: eigen branded backdrop op maat (aankoop)
   brandedPrijs: "700",
   afmetingBreedte: "200",
@@ -97,7 +97,7 @@ export const vergelijking = [
   },
   {
     kenmerk: "Backdrop",
-    lens: "Grote backdrop van hoge kwaliteit (hout of zwart) bij te huren aan slechts €50 — of laat je eigen branded backdrop maken.",
+    lens: "Grote backdrop van hoge kwaliteit (hout of zwart) bij te huren aan slechts €70 — of laat je eigen branded backdrop maken.",
     anderen: "Vaak niet beschikbaar of duur als losse optie.",
   },
   {
@@ -119,7 +119,7 @@ export const faq = [
   },
   {
     vraag: "Wat is het verschil tussen Gold en Luxe?",
-    antwoord: "Bij Gold (€340) zitten 250 prints inbegrepen. Bij Luxe (€400) print je onbeperkt én krijg je een grote 8x8 backdrop in hout of zwart. Beide hebben onbeperkt professionele DSLR-foto's en een gepersonaliseerde template.",
+    antwoord: "Bij Gold (€340) zitten 250 prints inbegrepen. Bij Luxe (€400) print je onbeperkt. Beide formules hebben onbeperkt professionele DSLR-foto's, een gepersonaliseerde template en props. Een backdrop kan je bijhuren of op maat laten maken.",
   },
   {
     vraag: "Hoe lang op voorhand moet ik boeken?",
